@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "infinite_abyss:deepsilver_block"
+    }
+  ],
+  "result": {
+    "item": "infinite_abyss:deepsilver_plate",
+    "count": 9
+  }
+}

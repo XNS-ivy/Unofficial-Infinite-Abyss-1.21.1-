@@ -1,0 +1,12 @@
+{
+  "type": "infinite_abyss:structure_feature",
+  "config": {
+    "structure": "infinite_abyss:pillar",
+    "ignored_blocks": "minecraft:structure_block",
+    "offset": [
+      0,
+      -60,
+      0
+    ]
+  }
+}

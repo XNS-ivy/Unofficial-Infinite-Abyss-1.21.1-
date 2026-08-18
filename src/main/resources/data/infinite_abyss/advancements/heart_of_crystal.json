@@ -1,0 +1,36 @@
+{
+  "display": {
+    "icon": {
+      "item": "infinite_abyss:crystal_heart"
+    },
+    "title": {
+      "translate": "advancements.heart_of_crystal.title"
+    },
+    "description": {
+      "translate": "advancements.heart_of_crystal.descr"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "heart_of_crystal": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "infinite_abyss:crystal_heart"
+            ],
+            "count": {
+              "min": 1,
+              "max": 64
+            }
+          }
+        ]
+      }
+    }
+  },
+  "parent": "infinite_abyss:firey_depths"
+}

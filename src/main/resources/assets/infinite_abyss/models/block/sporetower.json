@@ -1,0 +1,10 @@
+{
+  "parent": "infinite_abyss:custom/sporetower",
+  "textures": {
+    "all": "infinite_abyss:block/sporetower_item",
+    "particle": "infinite_abyss:block/sporetower_item",
+    "4": "infinite_abyss:block/sporetower_block",
+    "5": "infinite_abyss:block/sporetower_tendrils"
+  },
+  "render_type": "cutout"
+}

@@ -1,0 +1,22 @@
+{
+    "conditions": [
+        {
+          "type": "forge:mod_loaded",
+          "modid": "create"
+        }
+    ],
+    "type": "create:crushing",
+    "group": "minecraft:misc",
+    "ingredients": [
+        {
+            "item": "infinite_abyss:light_blue_crystal_block"
+        }
+    ], 
+    "results": [
+        {
+            "item": "infinite_abyss:rough_light_blue_crystal",
+            "count": 1
+        }
+    ],
+    "processingTime": 100
+}

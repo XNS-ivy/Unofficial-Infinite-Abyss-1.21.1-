@@ -1,0 +1,9 @@
+{
+  "parent": "infinite_abyss:custom/stalactite",
+  "textures": {
+    "all": "infinite_abyss:block/red_deepstone",
+    "particle": "infinite_abyss:block/red_deepstone",
+    "0": "infinite_abyss:block/red_deepstone"
+  },
+  "render_type": "solid"
+}

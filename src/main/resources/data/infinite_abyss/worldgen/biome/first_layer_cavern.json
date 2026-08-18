@@ -1,0 +1,120 @@
+{
+  "has_precipitation": true,
+  "temperature": 0.5,
+  "downfall": 0.5,
+  "effects": {
+    "foliage_color": 10387789,
+    "grass_color": -16751053,
+    "sky_color": -16777216,
+    "fog_color": -16777216,
+    "water_color": -16751002,
+    "water_fog_color": -16764109
+  },
+  "spawners": {
+    "monster": [
+      {
+        "type": "creeper",
+        "weight": 20,
+        "minCount": 1,
+        "maxCount": 4
+      },
+      {
+        "type": "guardian",
+        "weight": 20,
+        "minCount": 1,
+        "maxCount": 4
+      },
+      {
+        "type": "zombie",
+        "weight": 20,
+        "minCount": 1,
+        "maxCount": 4
+      },
+      {
+        "type": "zombie_villager",
+        "weight": 1,
+        "minCount": 1,
+        "maxCount": 4
+      },
+      {
+        "type": "skeleton",
+        "weight": 20,
+        "minCount": 1,
+        "maxCount": 4
+      },
+      {
+        "type": "slime",
+        "weight": 1,
+        "minCount": 4,
+        "maxCount": 12
+      },
+      {
+        "type": "spider",
+        "weight": 20,
+        "minCount": 1,
+        "maxCount": 4
+      }
+    ],
+    "creature": [],
+    "ambient": [],
+    "axolotls": [],
+    "underground_water_creature": [],
+    "water_creature": [],
+    "water_ambient": [],
+    "misc": []
+  },
+  "spawn_costs": {},
+  "carvers": {
+    "air": [
+      "minecraft:cave",
+      "minecraft:cave_extra_underground",
+      "minecraft:canyon"
+    ]
+  },
+  "features": [
+    [],
+    [],
+    [],
+    [
+      "infinite_abyss:l_1_s_1_feature",
+      "infinite_abyss:l_1_s_2_feature",
+      "infinite_abyss:l_1_s_3_feature",
+      "infinite_abyss:l_1_s_4_feature",
+      "infinite_abyss:l_1_s_5_feature",
+      "infinite_abyss:l_1_s_6_feature"
+    ],
+    [],
+    [],
+    [
+      "minecraft:ore_coal_upper",
+      "minecraft:ore_coal_lower",
+      "minecraft:ore_iron_upper",
+      "minecraft:ore_iron_middle",
+      "minecraft:ore_iron_small",
+      "minecraft:ore_gold",
+      "minecraft:ore_gold_lower",
+      "minecraft:ore_redstone",
+      "minecraft:ore_redstone_lower",
+      "minecraft:ore_diamond",
+      "minecraft:ore_diamond_large",
+      "minecraft:ore_diamond_buried",
+      "minecraft:ore_lapis",
+      "minecraft:ore_lapis_buried",
+      "minecraft:ore_copper",
+      "minecraft:underwater_magma",
+      "infinite_abyss:cursed_opal_ore",
+      "infinite_abyss:deepsilver_ore",
+      "infinite_abyss:territe_geode",
+      "infinite_abyss:opal_ore"
+    ],
+    [
+      "infinite_abyss:ruby_crystal",
+      "infinite_abyss:ruby_crystal_2",
+      "infinite_abyss:layer_1_stalagmite",
+      "infinite_abyss:deepstone_rock"
+    ],
+    [],
+    [],
+    []
+  ]
+}

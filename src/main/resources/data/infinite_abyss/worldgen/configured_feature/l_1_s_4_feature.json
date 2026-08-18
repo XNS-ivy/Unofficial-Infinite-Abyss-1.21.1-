@@ -1,0 +1,14 @@
+{
+  "type": "infinite_abyss:l_1_s_4_feature",
+  "config": {
+    "structure": "infinite_abyss:l1s_helper",
+    "random_rotation": true,
+    "random_mirror": true,
+    "ignored_blocks": "minecraft:structure_block",
+    "offset": [
+      0,
+      -1,
+      0
+    ]
+  }
+}

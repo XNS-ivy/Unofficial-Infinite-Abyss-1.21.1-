@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aaa",
+    "aaa",
+    "aaa"
+  ],
+  "key": {
+    "a": {
+      "item": "infinite_abyss:deepsilver_plate"
+    }
+  },
+  "result": {
+    "item": "infinite_abyss:deepsilver_block",
+    "count": 1
+  }
+}

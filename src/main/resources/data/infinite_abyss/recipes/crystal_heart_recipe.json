@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "bcb",
+    "dbd"
+  ],
+  "key": {
+    "a": {
+      "item": "infinite_abyss:deeprock_golem_spirit_stone"
+    },
+    "b": {
+      "item": "infinite_abyss:rainbow_crystal"
+    },
+    "c": {
+      "item": "infinite_abyss:enchanted_puffball_heart"
+    },
+    "d": {
+      "item": "infinite_abyss:violet_diamond"
+    }
+  },
+  "result": {
+    "item": "infinite_abyss:crystal_heart",
+    "count": 1
+  }
+}

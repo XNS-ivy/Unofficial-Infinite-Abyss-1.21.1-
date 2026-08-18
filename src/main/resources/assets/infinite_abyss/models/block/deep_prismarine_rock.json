@@ -1,0 +1,9 @@
+{
+  "parent": "infinite_abyss:custom/rock",
+  "textures": {
+    "all": "infinite_abyss:block/deep_prismarine_rock",
+    "particle": "infinite_abyss:block/deep_prismarine_rock",
+    "0": "infinite_abyss:block/deep_prismarine"
+  },
+  "render_type": "cutout"
+}

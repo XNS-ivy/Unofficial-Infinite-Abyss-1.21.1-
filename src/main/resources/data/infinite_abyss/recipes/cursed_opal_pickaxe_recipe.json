@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aaa",
+    "bcb",
+    " c "
+  ],
+  "key": {
+    "a": {
+      "item": "infinite_abyss:cursed_opal"
+    },
+    "b": {
+      "item": "infinite_abyss:opal"
+    },
+    "c": {
+      "item": "minecraft:blaze_rod"
+    }
+  },
+  "result": {
+    "item": "infinite_abyss:cursed_opal_pickaxe",
+    "count": 1
+  }
+}

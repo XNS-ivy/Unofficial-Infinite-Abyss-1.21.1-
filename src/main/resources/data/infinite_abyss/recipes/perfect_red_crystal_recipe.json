@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " a ",
+    "aaa",
+    " a "
+  ],
+  "key": {
+    "a": {
+      "item": "infinite_abyss:flawless_red_crystal"
+    }
+  },
+  "result": {
+    "item": "infinite_abyss:perfect_red_crystal",
+    "count": 1
+  }
+}

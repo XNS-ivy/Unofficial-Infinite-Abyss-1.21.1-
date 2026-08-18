@@ -1,0 +1,26 @@
+{
+  "display": {
+    "background": "minecraft:textures/block/stone.png",
+    "icon": {
+      "item": "minecraft:wooden_pickaxe"
+    },
+    "title": {
+      "translate": "advancements.the_journey_begins.title"
+    },
+    "description": {
+      "translate": "advancements.the_journey_begins.descr"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "the_journey_begins": {
+      "trigger": "minecraft:changed_dimension",
+      "conditions": {
+        "to": "infinite_abyss:first_layer"
+      }
+    }
+  }
+}

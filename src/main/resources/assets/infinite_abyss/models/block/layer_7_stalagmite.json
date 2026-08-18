@@ -1,0 +1,9 @@
+{
+  "parent": "infinite_abyss:custom/layer_7_stalagmite",
+  "textures": {
+    "all": "infinite_abyss:block/layer_7_stalagmite",
+    "particle": "infinite_abyss:block/layer_7_stalagmite",
+    "0": "infinite_abyss:block/slimy_7th_layer_stalagmite"
+  },
+  "render_type": "cutout"
+}

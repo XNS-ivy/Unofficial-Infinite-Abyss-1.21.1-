@@ -1,0 +1,8 @@
+{
+  "criteria": {
+    "logged_in": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "infinite_abyss:the_journey_begins"
+}

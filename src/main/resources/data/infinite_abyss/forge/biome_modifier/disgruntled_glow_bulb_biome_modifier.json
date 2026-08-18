@@ -1,0 +1,10 @@
+{
+  "type": "forge:add_spawns",
+  "biomes": "infinite_abyss:fourth_layer_cavern",
+  "spawners": {
+    "type": "infinite_abyss:disgruntled_glow_bulb",
+    "weight": 20,
+    "minCount": 4,
+    "maxCount": 4
+  }
+}

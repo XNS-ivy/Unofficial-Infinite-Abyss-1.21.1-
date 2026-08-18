@@ -1,0 +1,22 @@
+{
+    "conditions": [
+        {
+          "type": "forge:mod_loaded",
+          "modid": "create"
+        }
+    ],
+    "type": "create:crushing",
+    "group": "minecraft:misc",
+    "ingredients": [
+        {
+            "item": "infinite_abyss:charium_ore"
+        }
+    ], 
+    "results": [
+        {
+            "item": "infinite_abyss:rough_charium",
+            "count": 1
+        }
+    ],
+    "processingTime": 100
+}

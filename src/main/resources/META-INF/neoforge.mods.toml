@@ -1,0 +1,27 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+
+[[mods]]
+modId="infinite_abyss"
+version="1.8.5"
+displayName="Unofficial Infinite Abyss"
+displayURL="https://modrinth.com"
+logoFile="logo.png"
+credits="Original mod by Dreamcritting. Ported to 1.21.1 NeoForge by Community."
+authors="Dreamcritting, MCreator, Community"
+description="Unofficial port of Infinite Abyss for Minecraft 1.21.1 NeoForge. Adds 7 deep underground dimensions, dangerous creatures, custom armors, tools, and powerful bosses!"
+
+[[dependencies.infinite_abyss]]
+    modId="neoforge"
+    type="required"
+    versionRange="[21.1.0,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.infinite_abyss]]
+    modId="minecraft"
+    type="required"
+    versionRange="[1.21.1]"
+    ordering="NONE"
+    side="BOTH"

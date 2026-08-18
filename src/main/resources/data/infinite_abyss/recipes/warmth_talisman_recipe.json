@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aaa",
+    "aba",
+    "aca"
+  ],
+  "key": {
+    "a": {
+      "item": "infinite_abyss:astarium_crystal"
+    },
+    "b": {
+      "item": "infinite_abyss:flawless_light_blue_crystal"
+    },
+    "c": {
+      "item": "infinite_abyss:fire_crystal"
+    }
+  },
+  "result": {
+    "item": "infinite_abyss:warmth_talisman",
+    "count": 1
+  }
+}

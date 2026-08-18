@@ -1,0 +1,7 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "infinite_abyss:item/layer_1_stalactite"
+  },
+  "render_type": "translucent"
+}

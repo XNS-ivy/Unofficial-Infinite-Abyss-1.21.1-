@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    "infinite_abyss:deepstone",
+    "minecraft:deepslate",
+    "infinite_abyss:red_deepstone",
+    "infinite_abyss:fourth_layer_deepstone",
+    "infinite_abyss:fourth_layer_mycelium",
+    "infinite_abyss:mushroomy_deepstone",
+    "infinite_abyss:deep_prismarine",
+    "minecraft:prismarine",
+    "minecraft:blue_ice",
+    "minecraft:packed_ice",
+    "infinite_abyss:seventh_layer_deepstone",
+    "infinite_abyss:seventh_layer_slimy_deepstone"
+  ]
+}

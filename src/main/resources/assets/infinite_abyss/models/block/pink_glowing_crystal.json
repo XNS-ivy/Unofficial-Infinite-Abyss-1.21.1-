@@ -1,0 +1,9 @@
+{
+  "parent": "infinite_abyss:custom/small_crystal",
+  "textures": {
+    "all": "infinite_abyss:block/crystalpink",
+    "particle": "infinite_abyss:block/crystalpink",
+    "0": "infinite_abyss:block/pinkcrystalblock"
+  },
+  "render_type": "cutout"
+}

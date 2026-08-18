@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "abc",
+    "bdb",
+    "dba"
+  ],
+  "key": {
+    "a": {
+      "item": "infinite_abyss:puffball_heart"
+    },
+    "b": {
+      "item": "minecraft:amethyst_shard"
+    },
+    "c": {
+      "item": "infinite_abyss:cursed_opal"
+    },
+    "d": {
+      "item": "infinite_abyss:violet_diamond"
+    }
+  },
+  "result": {
+    "item": "infinite_abyss:shield_breaker",
+    "count": 1
+  }
+}

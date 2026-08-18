@@ -1,0 +1,20 @@
+{
+    "conditions": [
+        {
+            "type": "forge:mod_loaded",
+            "modid": "mekanism"
+        }
+    ],
+    "type": "mekanism:crushing",
+    "input": {
+        "ingredient": [
+            {
+                "item": "infinite_abyss:violet_diamond_ore"
+            }
+        ]
+    },
+    "output": {
+        "count": 2,
+        "item": "infinite_abyss:violet_diamond"
+    }
+}

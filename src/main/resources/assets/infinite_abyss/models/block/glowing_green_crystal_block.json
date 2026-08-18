@@ -1,0 +1,8 @@
+{
+  "parent": "block/cube_all",
+  "textures": {
+    "all": "infinite_abyss:block/glowing_green_crystal_block",
+    "particle": "infinite_abyss:block/glowing_green_crystal_block"
+  },
+  "render_type": "solid"
+}

@@ -1,0 +1,54 @@
+{
+    "conditions": [
+        {
+            "type": "forge:mod_loaded",
+            "modid": "immersiveengineering"
+        }
+    ],
+    "type": "immersiveengineering:mineral_mix",
+    "dimensions": [
+        "infinite_abyss:first_layer"
+    ],
+    "fail_chance": 0.05,
+    "ores": [
+        {
+            "chance": 0.35,
+            "output": {
+                "item": "minecraft:deepslate_iron_ore"
+            }
+        },
+        {
+            "chance": 0.35,
+            "output": {
+                "item": "minecraft:deepslate_copper_ore"
+            }
+        },
+        {
+            "chance": 0.3,
+            "output": {
+                "tag": "forge:dusts/sulfur"
+            }
+        }
+    ],
+    "spoils": [
+        {
+            "chance": 0.1,
+            "output": {
+                "item": "minecraft:gravel"
+            }
+        },
+        {
+            "chance": 0.6,
+            "output": {
+                "item": "infinite_abyss:deepstone"
+            }
+        },
+        {
+            "chance": 0.3,
+            "output": {
+                "item": "minecraft:cobbled_deepslate"
+            }
+        }
+    ],
+    "weight": 20
+}

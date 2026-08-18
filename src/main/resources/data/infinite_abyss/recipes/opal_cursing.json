@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "infinite_abyss:opal"
+    },
+    {
+      "item": "infinite_abyss:ectoplasm"
+    }
+  ],
+  "result": {
+    "item": "infinite_abyss:cursed_opal",
+    "count": 1
+  }
+}

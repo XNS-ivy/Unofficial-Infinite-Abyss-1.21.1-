@@ -1,0 +1,10 @@
+{
+  "type": "forge:add_spawns",
+  "biomes": "infinite_abyss:fourth_layer_cavern",
+  "spawners": {
+    "type": "infinite_abyss:mushroom_spider",
+    "weight": 20,
+    "minCount": 1,
+    "maxCount": 4
+  }
+}

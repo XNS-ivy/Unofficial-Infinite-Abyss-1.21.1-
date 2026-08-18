@@ -1,0 +1,72 @@
+package net.mcreator.infiniteabyss.init;
+
+import net.neoforged.fml.common.EventBusSubscriber;
+import net.mcreator.infiniteabyss.client.renderer.CharyaRenderer;
+import net.mcreator.infiniteabyss.client.renderer.ChomperRenderer;
+import net.mcreator.infiniteabyss.client.renderer.CrystalConstructRenderer;
+import net.mcreator.infiniteabyss.client.renderer.DeeprockGolemRenderer;
+import net.mcreator.infiniteabyss.client.renderer.DisgruntledGlowBulbRenderer;
+import net.mcreator.infiniteabyss.client.renderer.EyeballFrogRenderer;
+import net.mcreator.infiniteabyss.client.renderer.FireVortexRenderer;
+import net.mcreator.infiniteabyss.client.renderer.FrozenWitherRenderer;
+import net.mcreator.infiniteabyss.client.renderer.FrozenWitherShootProjectileRenderer;
+import net.mcreator.infiniteabyss.client.renderer.GiantEyeballFrogRenderer;
+import net.mcreator.infiniteabyss.client.renderer.GuardianKnightRenderer;
+import net.mcreator.infiniteabyss.client.renderer.HugeMineshaftSpawnRenderer;
+import net.mcreator.infiniteabyss.client.renderer.HugePuffballRenderer;
+import net.mcreator.infiniteabyss.client.renderer.IceCreeperRenderer;
+import net.mcreator.infiniteabyss.client.renderer.IceCubeRenderer;
+import net.mcreator.infiniteabyss.client.renderer.L1SHelperRenderer;
+import net.mcreator.infiniteabyss.client.renderer.L2SHelperRenderer;
+import net.mcreator.infiniteabyss.client.renderer.L6SHelperRenderer;
+import net.mcreator.infiniteabyss.client.renderer.L7SHelperRenderer;
+import net.mcreator.infiniteabyss.client.renderer.LightningGhostRenderer;
+import net.mcreator.infiniteabyss.client.renderer.MushroomSpiderRenderer;
+import net.mcreator.infiniteabyss.client.renderer.PuffballRenderer;
+import net.mcreator.infiniteabyss.client.renderer.ShadowEyesRenderer;
+import net.mcreator.infiniteabyss.client.renderer.SpikedHorrorRenderer;
+import net.mcreator.infiniteabyss.client.renderer.TempestOfFlameRenderer;
+import net.mcreator.infiniteabyss.client.renderer.VortexRenderer;
+import net.mcreator.infiniteabyss.client.renderer.WindSpiritRenderer;
+import net.mcreator.infiniteabyss.init.InfiniteAbyssModEntities;
+import net.minecraft.client.renderer.entity.ThrownItemRenderer;
+import net.minecraft.world.entity.EntityType;
+import net.neoforged.api.distmarker.Dist;
+import net.neoforged.neoforge.client.event.EntityRenderersEvent;
+import net.neoforged.bus.api.SubscribeEvent;
+import net.neoforged.fml.common.Mod;
+@EventBusSubscriber(bus=EventBusSubscriber.Bus.MOD, value={Dist.CLIENT})
+public class InfiniteAbyssModEntityRenderers {
+    @SubscribeEvent
+    public static void registerEntityRenderers(EntityRenderersEvent.RegisterRenderers event) {
+        event.registerEntityRenderer((EntityType)InfiniteAbyssModEntities.MUSHROOM_SPIDER.get(), MushroomSpiderRenderer::new);
+        event.registerEntityRenderer((EntityType)InfiniteAbyssModEntities.DISGRUNTLED_GLOW_BULB.get(), DisgruntledGlowBulbRenderer::new);
+        event.registerEntityRenderer((EntityType)InfiniteAbyssModEntities.DEEPROCK_GOLEM.get(), DeeprockGolemRenderer::new);
+        event.registerEntityRenderer((EntityType)InfiniteAbyssModEntities.ICE_CREEPER.get(), IceCreeperRenderer::new);
+        event.registerEntityRenderer((EntityType)InfiniteAbyssModEntities.ICE_CUBE.get(), IceCubeRenderer::new);
+        event.registerEntityRenderer((EntityType)InfiniteAbyssModEntities.PUFFBALL.get(), PuffballRenderer::new);
+        event.registerEntityRenderer((EntityType)InfiniteAbyssModEntities.HUGE_PUFFBALL.get(), HugePuffballRenderer::new);
+        event.registerEntityRenderer((EntityType)InfiniteAbyssModEntities.GUARDIAN_KNIGHT.get(), GuardianKnightRenderer::new);
+        event.registerEntityRenderer((EntityType)InfiniteAbyssModEntities.CHARYA.get(), CharyaRenderer::new);
+        event.registerEntityRenderer((EntityType)InfiniteAbyssModEntities.SHADOW_EYES.get(), ShadowEyesRenderer::new);
+        event.registerEntityRenderer((EntityType)InfiniteAbyssModEntities.CRYSTAL_CONSTRUCT.get(), CrystalConstructRenderer::new);
+        event.registerEntityRenderer((EntityType)InfiniteAbyssModEntities.WIND_SPIRIT.get(), WindSpiritRenderer::new);
+        event.registerEntityRenderer((EntityType)InfiniteAbyssModEntities.FROZEN_WITHER.get(), FrozenWitherRenderer::new);
+        event.registerEntityRenderer((EntityType)InfiniteAbyssModEntities.L_7_S_HELPER.get(), L7SHelperRenderer::new);
+        event.registerEntityRenderer((EntityType)InfiniteAbyssModEntities.L_1_S_HELPER.get(), L1SHelperRenderer::new);
+        event.registerEntityRenderer((EntityType)InfiniteAbyssModEntities.L_2_S_HELPER.get(), L2SHelperRenderer::new);
+        event.registerEntityRenderer((EntityType)InfiniteAbyssModEntities.L_6_S_HELPER.get(), L6SHelperRenderer::new);
+        event.registerEntityRenderer((EntityType)InfiniteAbyssModEntities.EYEBALL_FROG.get(), EyeballFrogRenderer::new);
+        event.registerEntityRenderer((EntityType)InfiniteAbyssModEntities.GIANT_EYEBALL_FROG.get(), GiantEyeballFrogRenderer::new);
+        event.registerEntityRenderer((EntityType)InfiniteAbyssModEntities.HUGE_MINESHAFT_SPAWN.get(), HugeMineshaftSpawnRenderer::new);
+        event.registerEntityRenderer((EntityType)InfiniteAbyssModEntities.LIGHTNING_GHOST.get(), LightningGhostRenderer::new);
+        event.registerEntityRenderer((EntityType)InfiniteAbyssModEntities.VORTEX.get(), VortexRenderer::new);
+        event.registerEntityRenderer((EntityType)InfiniteAbyssModEntities.TEMPEST_OF_FLAME.get(), TempestOfFlameRenderer::new);
+        event.registerEntityRenderer((EntityType)InfiniteAbyssModEntities.FIRE_VORTEX.get(), FireVortexRenderer::new);
+        event.registerEntityRenderer((EntityType)InfiniteAbyssModEntities.CHOMPER.get(), ChomperRenderer::new);
+        event.registerEntityRenderer((EntityType)InfiniteAbyssModEntities.SPIKED_HORROR.get(), SpikedHorrorRenderer::new);
+        event.registerEntityRenderer((EntityType)InfiniteAbyssModEntities.SPIKED_HORROR_PROJECTILE.get(), ThrownItemRenderer::new);
+        event.registerEntityRenderer((EntityType)InfiniteAbyssModEntities.FROZEN_WITHER_SHOOT_PROJECTILE.get(), FrozenWitherShootProjectileRenderer::new);
+        event.registerEntityRenderer((EntityType)InfiniteAbyssModEntities.CHARYA_SHOOT_PROJECTILE.get(), ThrownItemRenderer::new);
+    }
+}

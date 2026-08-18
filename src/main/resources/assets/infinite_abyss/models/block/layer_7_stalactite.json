@@ -1,0 +1,9 @@
+{
+  "parent": "infinite_abyss:custom/stalactite",
+  "textures": {
+    "all": "infinite_abyss:block/seventh_layer_deepstone",
+    "particle": "infinite_abyss:block/seventh_layer_deepstone",
+    "0": "infinite_abyss:block/seventh_layer_deepstone"
+  },
+  "render_type": "solid"
+}

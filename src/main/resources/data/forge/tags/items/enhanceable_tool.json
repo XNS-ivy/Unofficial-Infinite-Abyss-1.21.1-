@@ -1,0 +1,28 @@
+{
+  "replace": false,
+  "values": [
+    "infinite_abyss:cursed_opal_pickaxe",
+    "infinite_abyss:violet_diamond_pickaxe",
+    "minecraft:wooden_pickaxe",
+    "minecraft:stone_pickaxe",
+    "minecraft:iron_pickaxe",
+    "minecraft:golden_pickaxe",
+    "minecraft:diamond_pickaxe",
+    "minecraft:netherite_pickaxe",
+    "minecraft:wooden_axe",
+    "minecraft:stone_axe",
+    "minecraft:iron_axe",
+    "minecraft:golden_axe",
+    "minecraft:diamond_axe",
+    "minecraft:netherite_axe",
+    "minecraft:wooden_shovel",
+    "minecraft:stone_shovel",
+    "minecraft:iron_shovel",
+    "minecraft:golden_shovel",
+    "minecraft:diamond_shovel",
+    "minecraft:netherite_shovel",
+    "infinite_abyss:violet_diamond_drill",
+    "infinite_abyss:cursed_opal_shovel",
+    "infinite_abyss:cursed_opal_axe"
+  ]
+}

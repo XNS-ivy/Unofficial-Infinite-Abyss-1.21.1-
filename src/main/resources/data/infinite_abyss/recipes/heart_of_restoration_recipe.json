@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "cdc",
+    "ebe"
+  ],
+  "key": {
+    "a": {
+      "item": "infinite_abyss:pink_glowing_crystal"
+    },
+    "b": {
+      "item": "infinite_abyss:tentacle"
+    },
+    "c": {
+      "item": "infinite_abyss:deeprock_golem_spirit_stone"
+    },
+    "d": {
+      "item": "infinite_abyss:enchanted_puffball_heart"
+    },
+    "e": {
+      "item": "infinite_abyss:blue_glowing_crystal"
+    }
+  },
+  "result": {
+    "item": "infinite_abyss:heart_of_restoration",
+    "count": 1
+  }
+}

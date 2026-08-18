@@ -1,0 +1,9 @@
+{
+  "type": "infinite_abyss:structure_feature",
+  "config": {
+    "structure": "infinite_abyss:hugebones",
+    "random_rotation": true,
+    "random_mirror": true,
+    "ignored_blocks": "minecraft:structure_block"
+  }
+}

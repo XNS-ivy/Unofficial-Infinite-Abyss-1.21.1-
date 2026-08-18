@@ -1,0 +1,8 @@
+{
+  "parent": "block/cube_all",
+  "textures": {
+    "all": "infinite_abyss:block/flowering_deepstone",
+    "particle": "infinite_abyss:block/flowering_deepstone"
+  },
+  "render_type": "solid"
+}

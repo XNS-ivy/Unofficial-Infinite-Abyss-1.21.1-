@@ -1,0 +1,7 @@
+{
+  "type": "infinite_abyss:prismarine_house_1_feature",
+  "config": {
+    "structure": "infinite_abyss:prismarinehouse1",
+    "ignored_blocks": "minecraft:structure_block"
+  }
+}

@@ -1,0 +1,86 @@
+{
+    "type": "minecraft:block_column",
+    "config": {
+        "allowed_placement": {
+            "type": "minecraft:matching_blocks",
+            "blocks": "minecraft:air"
+        },
+        "direction": "down",
+        "layers": [
+            {
+                "height": {
+                    "type": "minecraft:weighted_list",
+                    "distribution": [
+                        {
+                            "data": {
+                                "type": "minecraft:uniform",
+        "min_inclusive": 0,
+        "max_inclusive": 12
+                            },
+                            "weight": 2
+                        },
+                        {
+                            "data": {
+                                "type": "minecraft:uniform",
+        "min_inclusive": 0,
+        "max_inclusive": 5
+                            },
+                            "weight": 3
+                        },
+                        {
+                            "data": {
+                                "type": "minecraft:uniform",
+        "min_inclusive": 0,
+        "max_inclusive": 7
+                            },
+                            "weight": 10
+                        }
+                    ]
+                },
+                "provider": {
+                    "type": "minecraft:weighted_state_provider",
+                    "entries": [
+                        {
+                            "data": {
+                                "Name": "infinite_abyss:strange_stem"
+                            },
+                            "weight": 35
+                        },
+                        {
+                            "data": {
+                                "Name": "infinite_abyss:strange_stem"
+                            },
+                            "weight": 1
+                        }
+                    ]
+                }
+            },
+            {
+                "height": 1,
+                "provider": {
+                    "type": "minecraft:weighted_state_provider",
+                    "entries": [
+                        {
+                            "data": {
+                                "Name": "infinite_abyss:strange_stem_bottom"
+                            },
+                            "weight": 4
+                        },
+                        {
+                            "data": {
+                                "Name": "infinite_abyss:strange_stem_bottom"
+                            },
+                            "weight": 1
+                        }
+                    ]
+                },
+                "values": {
+                    "type": "minecraft:uniform",
+        "min_inclusive": 20,
+        "max_inclusive": 22
+                }
+            }
+        ],
+        "prioritize_tip": true
+    }
+}

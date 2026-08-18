@@ -1,0 +1,8 @@
+{
+  "parent": "block/cube_all",
+  "textures": {
+    "all": "infinite_abyss:block/golden_crate",
+    "particle": "infinite_abyss:block/golden_crate"
+  },
+  "render_type": "solid"
+}

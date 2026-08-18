@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "infinite_abyss:sixth_layer_cavern",
+  "features": "infinite_abyss:light_blue_crystal",
+  "step": "vegetal_decoration"
+}

@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "cdc",
+    "efe"
+  ],
+  "key": {
+    "a": {
+      "item": "minecraft:prismarine_crystals"
+    },
+    "b": {
+      "item": "infinite_abyss:magical_conduit"
+    },
+    "c": {
+      "item": "minecraft:prismarine"
+    },
+    "d": {
+      "item": "infinite_abyss:anciant_shadowgem_helmet"
+    },
+    "e": {
+      "item": "infinite_abyss:deepsilver_plate"
+    },
+    "f": {
+      "item": "infinite_abyss:astarium_helmet"
+    }
+  },
+  "result": {
+    "item": "infinite_abyss:anciant_prismetal_helmet",
+    "count": 1
+  }
+}

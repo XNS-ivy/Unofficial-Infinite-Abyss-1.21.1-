@@ -1,0 +1,22 @@
+{
+    "conditions": [
+        {
+          "type": "forge:mod_loaded",
+          "modid": "create"
+        }
+    ],
+    "type": "create:crushing",
+    "group": "minecraft:misc",
+    "ingredients": [
+        {
+            "item": "infinite_abyss:cursed_opal_ore"
+        }
+    ], 
+    "results": [
+        {
+            "item": "infinite_abyss:cursed_opal",
+            "count": 2
+        }
+    ],
+    "processingTime": 100
+}

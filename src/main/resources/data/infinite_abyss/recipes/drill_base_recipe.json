@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aaa",
+    "bcd",
+    "dea"
+  ],
+  "key": {
+    "a": {
+      "item": "infinite_abyss:drill_part"
+    },
+    "b": {
+      "item": "minecraft:iron_block"
+    },
+    "c": {
+      "item": "infinite_abyss:mechanical_heart"
+    },
+    "d": {
+      "item": "infinite_abyss:vicerite_crystal"
+    },
+    "e": {
+      "item": "minecraft:iron_bars"
+    }
+  },
+  "result": {
+    "item": "infinite_abyss:drill_base",
+    "count": 1
+  }
+}

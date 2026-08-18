@@ -1,0 +1,9 @@
+{
+  "type": "infinite_abyss:shroom_1_feature",
+  "config": {
+    "structure": "infinite_abyss:shroom1",
+    "random_rotation": true,
+    "random_mirror": true,
+    "ignored_blocks": "minecraft:structure_block"
+  }
+}

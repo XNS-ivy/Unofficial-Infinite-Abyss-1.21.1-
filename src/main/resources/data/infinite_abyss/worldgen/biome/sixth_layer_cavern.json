@@ -1,0 +1,88 @@
+{
+  "has_precipitation": true,
+  "temperature": 0,
+  "downfall": 0.5,
+  "effects": {
+    "particle": {
+      "options": {
+        "type": "snowflake"
+      },
+      "probability": 0.002
+    },
+    "foliage_color": 10387789,
+    "grass_color": 9470285,
+    "sky_color": -16777216,
+    "fog_color": -16777216,
+    "water_color": 4159204,
+    "water_fog_color": 329011
+  },
+  "spawners": {
+    "monster": [
+      {
+        "type": "stray",
+        "weight": 20,
+        "minCount": 1,
+        "maxCount": 4
+      },
+      {
+        "type": "infinite_abyss:ice_creeper",
+        "weight": 10,
+        "minCount": 1,
+        "maxCount": 4
+      },
+      {
+        "type": "infinite_abyss:ice_cube",
+        "weight": 20,
+        "minCount": 4,
+        "maxCount": 12
+      },
+      {
+        "type": "infinite_abyss:wind_spirit",
+        "weight": 20,
+        "minCount": 1,
+        "maxCount": 4
+      }
+    ],
+    "creature": [],
+    "ambient": [],
+    "axolotls": [],
+    "underground_water_creature": [],
+    "water_creature": [],
+    "water_ambient": [],
+    "misc": []
+  },
+  "spawn_costs": {},
+  "carvers": {
+    "air": [
+      "minecraft:cave",
+      "minecraft:cave_extra_underground",
+      "minecraft:canyon"
+    ]
+  },
+  "features": [
+    [],
+    [],
+    [],
+    [
+      "infinite_abyss:castle_feature",
+      "infinite_abyss:l_6_s_1_feature",
+      "infinite_abyss:l_6_s_2_feature",
+      "infinite_abyss:l_6_s_3_feature",
+      "infinite_abyss:l_6_s_4_feature"
+    ],
+    [],
+    [],
+    [],
+    [
+      "infinite_abyss:deep_amethyst_crystal",
+      "infinite_abyss:deep_amethyst_crystal_2",
+      "infinite_abyss:ice_rock",
+      "infinite_abyss:ice_spike",
+      "infinite_abyss:icicles",
+      "infinite_abyss:ice_marbling"
+    ],
+    [],
+    [],
+    []
+  ]
+}

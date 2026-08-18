@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "infinite_abyss:block/puffball_bottom",
+    "up": "infinite_abyss:block/puffball_top",
+    "north": "infinite_abyss:block/puffball_side",
+    "east": "infinite_abyss:block/puffball_side",
+    "south": "infinite_abyss:block/puffball_side",
+    "west": "infinite_abyss:block/puffball_side",
+    "particle": "infinite_abyss:block/puffball_bottom"
+  },
+  "render_type": "solid"
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "block/cube_all",
+  "textures": {
+    "all": "infinite_abyss:block/vicerite_ore",
+    "particle": "infinite_abyss:block/vicerite_ore"
+  },
+  "render_type": "solid"
+}

@@ -1,0 +1,11 @@
+{
+    "conditions": [
+        {
+            "type": "forge:mod_loaded",
+            "modid": "immersiveengineering"
+        }
+    ],
+    "type": "immersiveengineering:thermoelectric_source",
+    "singleBlock": "infinite_abyss:fire_crystal",
+    "tempKelvin": 1300
+}

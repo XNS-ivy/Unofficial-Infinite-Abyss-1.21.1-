@@ -1,0 +1,9 @@
+{
+  "parent": "infinite_abyss:custom/glowing_fungus",
+  "textures": {
+    "all": "infinite_abyss:block/glowingshroom",
+    "particle": "infinite_abyss:block/glowingshroom",
+    "1": "infinite_abyss:block/glowing_green_fungus"
+  },
+  "render_type": "cutout"
+}

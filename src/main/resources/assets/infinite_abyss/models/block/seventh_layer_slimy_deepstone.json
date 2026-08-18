@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "infinite_abyss:block/seventh_layer_deepstone",
+    "up": "infinite_abyss:block/slimy_7th_layer_deepstone",
+    "north": "infinite_abyss:block/slimy_7th_layer_deepstone_side",
+    "east": "infinite_abyss:block/slimy_7th_layer_deepstone_side",
+    "south": "infinite_abyss:block/slimy_7th_layer_deepstone_side",
+    "west": "infinite_abyss:block/slimy_7th_layer_deepstone_side",
+    "particle": "infinite_abyss:block/seventh_layer_deepstone"
+  },
+  "render_type": "solid"
+}

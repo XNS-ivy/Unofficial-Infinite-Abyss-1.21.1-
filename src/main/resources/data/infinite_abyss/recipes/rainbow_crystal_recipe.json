@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "infinite_abyss:glowing_green_crystal_block"
+    },
+    {
+      "item": "minecraft:glowstone"
+    },
+    {
+      "item": "infinite_abyss:fire_crystal"
+    },
+    {
+      "item": "minecraft:amethyst_block"
+    },
+    {
+      "item": "infinite_abyss:glowing_pink_crystal"
+    },
+    {
+      "item": "infinite_abyss:glowing_red_crystal"
+    }
+  ],
+  "result": {
+    "item": "infinite_abyss:rainbow_crystal",
+    "count": 6
+  }
+}

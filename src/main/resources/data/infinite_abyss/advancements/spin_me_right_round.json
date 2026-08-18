@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "item": "infinite_abyss:rainbow_crystal"
+    },
+    "title": {
+      "translate": "advancements.spin_me_right_round.title"
+    },
+    "description": {
+      "translate": "advancements.spin_me_right_round.descr"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "spin_me_right_round": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "infinite_abyss:under_the_lava"
+}

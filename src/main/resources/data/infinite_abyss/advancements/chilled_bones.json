@@ -1,0 +1,26 @@
+{
+  "display": {
+    "icon": {
+      "item": "infinite_abyss:cursed_opal_pickaxe"
+    },
+    "title": {
+      "translate": "advancements.chilled_bones.title"
+    },
+    "description": {
+      "translate": "advancements.chilled_bones.descr"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "chilled_bones": {
+      "trigger": "minecraft:changed_dimension",
+      "conditions": {
+        "to": "infinite_abyss:sixth_layer"
+      }
+    }
+  },
+  "parent": "infinite_abyss:watery_grave"
+}

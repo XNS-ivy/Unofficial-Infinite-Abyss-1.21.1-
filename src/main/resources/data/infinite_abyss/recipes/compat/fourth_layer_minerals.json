@@ -1,0 +1,48 @@
+{
+    "conditions": [
+        {
+            "type": "forge:mod_loaded",
+            "modid": "immersiveengineering"
+        }
+    ],
+    "type": "immersiveengineering:mineral_mix",
+    "dimensions": [
+        "infinite_abyss:third_layer"
+    ],
+    "fail_chance": 0.05,
+    "ores": [
+        {
+            "chance": 0.3,
+            "output": {
+                "item": "infinite_abyss:glowing_red_crystal"
+            }
+        },
+        {
+            "chance": 0.35,
+            "output": {
+                "item": "infinite_abyss:cursed_opal_ore"
+            }
+        },
+        {
+            "chance": 0.35,
+            "output": {
+                "item": "infinite_abyss:deepsilver_ore"
+            }
+        }
+    ],
+    "spoils": [
+        {
+            "chance": 0.1,
+            "output": {
+                "item": "infinite_abyss:mushroomy_deepstone"
+            }
+        },
+        {
+            "chance": 0.9,
+            "output": {
+                "item": "infinite_abyss:fourth_layer_cobbled_deepstone"
+            }
+        }
+    ],
+    "weight": 25
+}

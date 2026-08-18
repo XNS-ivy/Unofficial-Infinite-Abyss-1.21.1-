@@ -1,0 +1,12 @@
+{
+  "replace": false,
+  "values": [
+    "infinite_abyss:opal_ore",
+    "infinite_abyss:cursed_opal_ore",
+    "infinite_abyss:violet_diamond_ore",
+    "infinite_abyss:deepsilver_ore",
+    "infinite_abyss:charium_ore",
+    "infinite_abyss:astarium_ore",
+    "infinite_abyss:vicerite_ore"
+  ]
+}

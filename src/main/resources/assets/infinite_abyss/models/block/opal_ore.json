@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "infinite_abyss:block/opal_ore",
+    "up": "infinite_abyss:block/opal_ore",
+    "north": "infinite_abyss:block/opal_ore",
+    "east": "infinite_abyss:block/opal_ore",
+    "south": "infinite_abyss:block/opal_ore",
+    "west": "infinite_abyss:block/opal_ore",
+    "particle": "infinite_abyss:block/opal_ore"
+  },
+  "render_type": "solid"
+}

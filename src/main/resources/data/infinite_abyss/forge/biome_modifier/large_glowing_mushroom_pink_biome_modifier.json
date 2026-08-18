@@ -1,0 +1,9 @@
+{
+  "type": "forge:add_features",
+  "biomes": [
+    "infinite_abyss:first_layer_cavern",
+    "infinite_abyss:fourth_layer_cavern"
+  ],
+  "features": "infinite_abyss:large_glowing_mushroom_pink",
+  "step": "vegetal_decoration"
+}

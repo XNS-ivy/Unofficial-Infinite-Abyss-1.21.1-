@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "infinite_abyss:block/deepstone",
+    "up": "infinite_abyss:block/slimeydeepstone",
+    "north": "infinite_abyss:block/slimeydeepstoneside",
+    "east": "infinite_abyss:block/slimeydeepstoneside",
+    "south": "infinite_abyss:block/slimeydeepstoneside",
+    "west": "infinite_abyss:block/slimeydeepstoneside",
+    "particle": "infinite_abyss:block/deepstone"
+  },
+  "render_type": "solid"
+}

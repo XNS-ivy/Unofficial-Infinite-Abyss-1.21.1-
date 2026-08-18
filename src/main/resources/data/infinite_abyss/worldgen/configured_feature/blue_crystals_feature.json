@@ -1,0 +1,12 @@
+{
+  "type": "infinite_abyss:blue_crystals_feature",
+  "config": {
+    "structure": "infinite_abyss:bluecrystals",
+    "ignored_blocks": "minecraft:structure_block",
+    "offset": [
+      0,
+      -1,
+      0
+    ]
+  }
+}

@@ -1,0 +1,78 @@
+{
+    "type": "minecraft:block_column",
+    "config": {
+        "allowed_placement": {
+            "type": "minecraft:matching_blocks",
+            "blocks": "minecraft:air"
+        },
+        "direction": "down",
+        "layers": [
+            {
+                "height": 1,
+                "provider": {
+                    "type": "minecraft:weighted_state_provider",
+                    "entries": [
+                        {
+                            "data": {
+                                "Name": "infinite_abyss:icicle_top"
+                            },
+                            "weight": 35
+                        },
+                        {
+                            "data": {
+                                "Name": "infinite_abyss:icicle_top"
+                            },
+                            "weight": 1
+                        }
+                    ]
+                }
+            },
+            {
+                "height": 1,
+                "provider": {
+                    "type": "minecraft:weighted_state_provider",
+                    "entries": [
+                        {
+                            "data": {
+                                "Name": "infinite_abyss:icicle_middle"
+                            },
+                            "weight": 35
+                        },
+                        {
+                            "data": {
+                                "Name": "infinite_abyss:icicle_middle"
+                            },
+                            "weight": 1
+                        }
+                    ]
+                }
+            },
+            {
+                "height": 1,
+                "provider": {
+                    "type": "minecraft:weighted_state_provider",
+                    "entries": [
+                        {
+                            "data": {
+                                "Name": "infinite_abyss:icicle_bottom"
+                            },
+                            "weight": 4
+                        },
+                        {
+                            "data": {
+                                "Name": "infinite_abyss:icicle_bottom"
+                            },
+                            "weight": 1
+                        }
+                    ]
+                },
+                "values": {
+                    "type": "minecraft:uniform",
+        "min_inclusive": 20,
+        "max_inclusive": 22
+                }
+            }
+        ],
+        "prioritize_tip": true
+    }
+}

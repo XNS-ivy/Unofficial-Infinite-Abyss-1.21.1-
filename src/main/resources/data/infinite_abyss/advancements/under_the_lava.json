@@ -1,0 +1,26 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:diamond_pickaxe"
+    },
+    "title": {
+      "translate": "advancements.under_the_lava.title"
+    },
+    "description": {
+      "translate": "advancements.under_the_lava.descr"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "under_the_lava": {
+      "trigger": "minecraft:changed_dimension",
+      "conditions": {
+        "to": "infinite_abyss:fourth_layer"
+      }
+    }
+  },
+  "parent": "infinite_abyss:firey_depths"
+}

@@ -1,0 +1,42 @@
+{
+    "conditions": [
+        {
+            "type": "forge:mod_loaded",
+            "modid": "immersiveengineering"
+        }
+    ],
+    "type": "immersiveengineering:mineral_mix",
+    "dimensions": [
+        "infinite_abyss:seventh_layer"
+    ],
+    "fail_chance": 0.05,
+    "ores": [
+        {
+            "chance": 0.5,
+            "output": {
+                "item": "infinite_abyss:charium_ore"
+            }
+        },
+        {
+            "chance": 0.5,
+            "output": {
+                "item": "infinite_abyss:seventh_layer_cobbled_deepstone"
+            }
+        }
+    ],
+    "spoils": [
+        {
+            "chance": 0.2,
+            "output": {
+                "item": "infinite_abyss:seventh_layer_molten_deepstone"
+            }
+        },
+        {
+            "chance": 0.8,
+            "output": {
+                "item": "infinite_abyss:seventh_layer_cobbled_deepstone"
+            }
+        }
+    ],
+    "weight": 25
+}

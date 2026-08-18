@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "axis=z": {
+      "model": "infinite_abyss:block/fourth_layer_portal_ew"
+    },
+    "axis=x": {
+      "model": "infinite_abyss:block/fourth_layer_portal_ns"
+    }
+  }
+}

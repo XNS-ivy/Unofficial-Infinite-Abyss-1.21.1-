@@ -1,0 +1,8 @@
+{
+  "parent": "block/cube_all",
+  "textures": {
+    "all": "infinite_abyss:block/violet_diamond_block",
+    "particle": "infinite_abyss:block/violet_diamond_block"
+  },
+  "render_type": "solid"
+}

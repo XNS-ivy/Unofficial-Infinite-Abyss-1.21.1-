@@ -1,0 +1,8 @@
+{
+  "parent": "block/cross",
+  "textures": {
+    "cross": "infinite_abyss:block/icicle_top",
+    "particle": "infinite_abyss:block/icicle_top"
+  },
+  "render_type": "cutout"
+}

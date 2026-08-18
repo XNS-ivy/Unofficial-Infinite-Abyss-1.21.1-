@@ -1,0 +1,25 @@
+package net.mcreator.infiniteabyss.world.features;
+
+import net.mcreator.infiniteabyss.procedures.BlueCrystalsAdditionalGenerationConditionProcedure;
+import net.mcreator.infiniteabyss.world.features.StructureFeature;
+import net.mcreator.infiniteabyss.world.features.configurations.StructureFeatureConfiguration;
+import net.minecraft.world.level.LevelAccessor;
+import net.minecraft.world.level.WorldGenLevel;
+import net.minecraft.world.level.levelgen.feature.FeaturePlaceContext;
+public class BlueCrystals2FeatureFeature
+extends StructureFeature {
+    public BlueCrystals2FeatureFeature() {
+        super(StructureFeatureConfiguration.CODEC);
+    }
+    @Override
+    public boolean place(FeaturePlaceContext<StructureFeatureConfiguration> context) {
+        int z;
+        int y;
+        int x;
+        WorldGenLevel world = context.level();
+        if (!BlueCrystalsAdditionalGenerationConditionProcedure.execute((LevelAccessor)world, x = context.origin().getX(), y = context.origin().getY(), z = context.origin().getZ())) {
+            return false;
+        }
+        return super.place(context);
+    }
+}

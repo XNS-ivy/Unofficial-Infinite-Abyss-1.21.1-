@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "infinite_abyss:fith_layer_cave",
+  "features": "infinite_abyss:vicerite_ore",
+  "step": "underground_ores"
+}

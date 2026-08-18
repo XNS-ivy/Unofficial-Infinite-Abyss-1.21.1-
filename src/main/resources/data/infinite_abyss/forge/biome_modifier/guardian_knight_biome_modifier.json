@@ -1,0 +1,10 @@
+{
+  "type": "forge:add_spawns",
+  "biomes": "infinite_abyss:fith_layer_cave",
+  "spawners": {
+    "type": "infinite_abyss:guardian_knight",
+    "weight": 20,
+    "minCount": 1,
+    "maxCount": 4
+  }
+}

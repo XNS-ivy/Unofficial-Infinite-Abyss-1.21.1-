@@ -1,0 +1,6 @@
+{
+  "parent": "item/handheld",
+  "textures": {
+    "layer0": "infinite_abyss:item/cursed_opal_axe_anim"
+  }
+}

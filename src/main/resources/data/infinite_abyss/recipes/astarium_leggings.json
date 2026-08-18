@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aaa",
+    "aba",
+    "a a"
+  ],
+  "key": {
+    "a": {
+      "item": "infinite_abyss:astarium_crystal"
+    },
+    "b": {
+      "item": "infinite_abyss:vicerite_crystal"
+    }
+  },
+  "result": {
+    "item": "infinite_abyss:astarium_leggings",
+    "count": 1
+  }
+}

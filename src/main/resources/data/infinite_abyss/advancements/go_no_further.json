@@ -1,0 +1,26 @@
+{
+  "display": {
+    "icon": {
+      "item": "infinite_abyss:violet_diamond_pickaxe"
+    },
+    "title": {
+      "translate": "advancements.go_no_further.title"
+    },
+    "description": {
+      "translate": "advancements.go_no_further.descr"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "go_no_further": {
+      "trigger": "minecraft:changed_dimension",
+      "conditions": {
+        "to": "infinite_abyss:seventh_layer"
+      }
+    }
+  },
+  "parent": "infinite_abyss:chilled_bones"
+}

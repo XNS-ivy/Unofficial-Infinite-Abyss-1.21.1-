@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:ore",
+  "config": {
+    "size": 32,
+    "discard_chance_on_air_exposure": 0,
+    "targets": [
+      {
+        "target": {
+          "predicate_type": "blockstate_match",
+          "block_state": {
+            "Name": "minecraft:blue_ice"
+          }
+        },
+        "state": {
+          "Name": "infinite_abyss:light_blue_crystal_block"
+        }
+      }
+    ]
+  }
+}

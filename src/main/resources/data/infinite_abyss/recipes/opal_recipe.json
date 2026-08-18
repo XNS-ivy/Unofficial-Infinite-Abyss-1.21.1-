@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "infinite_abyss:opal_block"
+    }
+  ],
+  "result": {
+    "item": "infinite_abyss:opal",
+    "count": 9
+  }
+}

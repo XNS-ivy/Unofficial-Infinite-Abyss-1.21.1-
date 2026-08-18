@@ -1,0 +1,9 @@
+{
+  "parent": "infinite_abyss:custom/rock",
+  "textures": {
+    "all": "infinite_abyss:block/ice_rock",
+    "particle": "infinite_abyss:block/ice_rock",
+    "0": "infinite_abyss:block/packed_ice"
+  },
+  "render_type": "cutout"
+}

@@ -1,24 +1,30 @@
-# Compiled class file
-*.class
+# Gradle build output & caches
+.gradle/
+build/
+bin/
+out/
+run/
+logs/
 
-# Log file
+# IDE files
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.settings/
+.classpath
+.project
+
+# OS / Misc
+.DS_Store
+Thumbs.db
 *.log
-
-# BlueJ files
-*.ctxt
-
-# Mobile Tools for Java (J2ME)
-.mtj.tmp/
-
-# Package Files #
 *.jar
-*.war
-*.nar
-*.ear
+!libs/*.jar
 *.zip
-*.tar.gz
-*.rar
-
-# virtual machine crash logs, see http://www.java.com/en/download/help/error_hotspot.xml
 hs_err_pid*
 replay_pid*
+
+# Temporary scratch scripts
+scratch/

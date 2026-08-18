@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aaa",
+    "aba",
+    "aaa"
+  ],
+  "key": {
+    "a": {
+      "item": "minecraft:torch"
+    },
+    "b": {
+      "item": "infinite_abyss:ectoplasm"
+    }
+  },
+  "result": {
+    "item": "minecraft:soul_torch",
+    "count": 8
+  }
+}

@@ -1,0 +1,48 @@
+{
+    "conditions": [
+        {
+            "type": "forge:mod_loaded",
+            "modid": "immersiveengineering"
+        }
+    ],
+    "type": "immersiveengineering:mineral_mix",
+    "dimensions": [
+        "infinite_abyss:second_layer"
+    ],
+    "fail_chance": 0.05,
+    "ores": [
+        {
+            "chance": 0.3,
+            "output": {
+                "item": "infinite_abyss:glowing_red_crystal"
+            }
+        },
+        {
+            "chance": 0.35,
+            "output": {
+                "item": "infinite_abyss:opal_ore"
+            }
+        },
+        {
+            "chance": 0.35,
+            "output": {
+                "item": "infinite_abyss:fire_crystal"
+            }
+        }
+    ],
+    "spoils": [
+        {
+            "chance": 0.1,
+            "output": {
+                "item": "minecraft:magma_block"
+            }
+        },
+        {
+            "chance": 0.9,
+            "output": {
+                "item": "infinite_abyss:red_cobbled_deepstone"
+            }
+        }
+    ],
+    "weight": 25
+}

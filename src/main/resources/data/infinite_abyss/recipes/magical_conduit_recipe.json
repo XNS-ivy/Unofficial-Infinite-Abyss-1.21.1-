@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "bab",
+    "aba"
+  ],
+  "key": {
+    "a": {
+      "item": "infinite_abyss:cut_light_blue_crystal"
+    },
+    "b": {
+      "item": "infinite_abyss:ectoplasm"
+    }
+  },
+  "result": {
+    "item": "infinite_abyss:magical_conduit",
+    "count": 1
+  }
+}

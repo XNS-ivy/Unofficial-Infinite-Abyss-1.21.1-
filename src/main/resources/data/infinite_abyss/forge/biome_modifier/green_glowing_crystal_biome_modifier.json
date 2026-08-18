@@ -1,0 +1,9 @@
+{
+  "type": "forge:add_features",
+  "biomes": [
+    "infinite_abyss:first_layer_cavern",
+    "infinite_abyss:fith_layer_cave"
+  ],
+  "features": "infinite_abyss:green_glowing_crystal",
+  "step": "vegetal_decoration"
+}

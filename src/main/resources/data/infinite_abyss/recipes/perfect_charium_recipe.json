@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " a ",
+    "aaa",
+    " a "
+  ],
+  "key": {
+    "a": {
+      "item": "infinite_abyss:flawless_charium"
+    }
+  },
+  "result": {
+    "item": "infinite_abyss:perfect_charium",
+    "count": 1
+  }
+}

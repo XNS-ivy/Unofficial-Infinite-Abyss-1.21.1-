@@ -1,0 +1,78 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "infinite_abyss:block/mushroomy_deepstone"
+      },
+      {
+        "model": "infinite_abyss:block/mushroomy_deepstone",
+        "x": 90
+      },
+      {  
+        "model": "infinite_abyss:block/mushroomy_deepstone",
+        "x": 180
+      },
+      {
+        "model": "infinite_abyss:block/mushroomy_deepstone",
+        "x": 270
+      },
+      {
+        "model": "infinite_abyss:block/mushroomy_deepstone",
+        "y": 90
+      },
+      {
+        "model": "infinite_abyss:block/mushroomy_deepstone",
+        "y": 90,
+        "x": 90
+      },
+      {
+        "model": "infinite_abyss:block/mushroomy_deepstone",
+        "y": 90,
+        "x": 180
+      },
+      {
+        "model": "infinite_abyss:block/mushroomy_deepstone",
+        "y": 90,
+        "x": 270
+      },
+      {
+        "model": "infinite_abyss:block/mushroomy_deepstone",
+        "y": 180
+      },
+      {
+        "model": "infinite_abyss:block/mushroomy_deepstone",
+        "y": 180,
+        "x": 90
+      },
+      {
+        "model": "infinite_abyss:block/mushroomy_deepstone",
+        "y": 180,
+        "x": 180
+      },
+      {
+        "model": "infinite_abyss:block/mushroomy_deepstone",
+        "y": 180,
+        "x": 270
+      },
+      {
+        "model": "infinite_abyss:block/mushroomy_deepstone",
+        "y": 270
+      },
+      {
+        "model": "infinite_abyss:block/mushroomy_deepstone",
+        "y": 270,
+        "x": 90
+      },
+      {
+        "model": "infinite_abyss:block/mushroomy_deepstone",
+        "y": 270,
+        "x": 180
+      },
+      {
+        "model": "infinite_abyss:block/mushroomy_deepstone",
+        "y": 270,
+        "x": 270
+      }
+    ]
+  }
+}

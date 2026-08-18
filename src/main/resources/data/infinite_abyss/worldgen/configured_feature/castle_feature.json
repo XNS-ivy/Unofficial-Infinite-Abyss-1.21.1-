@@ -1,0 +1,12 @@
+{
+  "type": "infinite_abyss:castle_feature",
+  "config": {
+    "structure": "infinite_abyss:castle",
+    "ignored_blocks": "minecraft:structure_block",
+    "offset": [
+      0,
+      -4,
+      0
+    ]
+  }
+}

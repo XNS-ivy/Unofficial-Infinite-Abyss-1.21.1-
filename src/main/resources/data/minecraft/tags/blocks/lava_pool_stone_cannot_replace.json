@@ -1,0 +1,23 @@
+{
+  "replace": false,
+  "values": [
+    "infinite_abyss:deepstone",
+    "infinite_abyss:slimy_deepstone",
+    "infinite_abyss:red_deepstone",
+    "infinite_abyss:fourth_layer_deepstone",
+    "infinite_abyss:deep_prismarine",
+    "infinite_abyss:seventh_layer_deepstone",
+    "infinite_abyss:glowing_green_crystal_block",
+    "infinite_abyss:opal_ore",
+    "infinite_abyss:glowing_pink_crystal",
+    "infinite_abyss:cursed_opal_ore",
+    "infinite_abyss:glowing_red_crystal",
+    "infinite_abyss:fourth_layer_deepslate",
+    "infinite_abyss:violet_diamond_ore",
+    "minecraft:magma_block",
+    "minecraft:prismarine",
+    "minecraft:packed_ice",
+    "minecraft:blue_ice",
+    "infinite_abyss:seventh_layer_slimy_deepstone"
+  ]
+}

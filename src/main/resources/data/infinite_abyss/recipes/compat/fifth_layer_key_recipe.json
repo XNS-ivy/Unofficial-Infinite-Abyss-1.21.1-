@@ -1,0 +1,35 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " 12",
+    "345",
+    "67 "
+  ],
+  "key": {
+    "1": {
+      "item": "infinite_abyss:opal"
+    },
+    "2": {
+      "item": "infinite_abyss:deepsilver_plate"
+    },
+    "3": {
+      "item": "infinite_abyss:opal"
+    },
+    "4": {
+      "item": "infinite_abyss:cursed_opal"
+    },
+    "5": {
+      "item": "infinite_abyss:deepsilver_plate"
+    },
+    "6": {
+      "item": "infinite_abyss:cursed_opal"
+    },
+    "7": {
+      "item": "infinite_abyss:opal"
+    }
+  },
+  "result": {
+    "item": "infinite_abyss:fifth_layer",
+    "count": 1
+  }
+}

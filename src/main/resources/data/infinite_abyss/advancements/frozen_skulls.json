@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "item": "infinite_abyss:wither_artefact"
+    },
+    "title": {
+      "translate": "advancements.frozen_skulls.title"
+    },
+    "description": {
+      "translate": "advancements.frozen_skulls.descr"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "frozen_skulls": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "infinite_abyss:go_no_further"
+}

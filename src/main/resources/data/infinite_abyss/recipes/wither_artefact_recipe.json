@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "cdc",
+    "efe"
+  ],
+  "key": {
+    "a": {
+      "item": "infinite_abyss:blue_glowing_crystal"
+    },
+    "b": {
+      "item": "infinite_abyss:dead_crystal_heart"
+    },
+    "c": {
+      "item": "minecraft:soul_sand"
+    },
+    "d": {
+      "item": "infinite_abyss:heart_of_restoration"
+    },
+    "e": {
+      "item": "infinite_abyss:deepsilver_plate"
+    },
+    "f": {
+      "item": "infinite_abyss:flawless_charium"
+    }
+  },
+  "result": {
+    "item": "infinite_abyss:wither_artefact",
+    "count": 1
+  }
+}

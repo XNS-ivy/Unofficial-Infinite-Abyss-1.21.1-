@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aa",
+    "aa"
+  ],
+  "key": {
+    "a": {
+      "item": "infinite_abyss:rough_light_blue_crystal"
+    }
+  },
+  "result": {
+    "item": "infinite_abyss:light_blue_crystal_block",
+    "count": 1
+  }
+}

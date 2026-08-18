@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:netherrack_replace_blobs",
+  "config": {
+    "target": {
+      "Name": "minecraft:blue_ice"
+    },
+    "state": {
+      "Name": "minecraft:packed_ice"
+    },
+    "radius": {
+      "type": "minecraft:biased_to_bottom",
+        "min_inclusive": 2,
+        "max_inclusive": 8
+    }
+  }
+}

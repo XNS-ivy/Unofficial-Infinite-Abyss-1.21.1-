@@ -1,0 +1,26 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:netherite_pickaxe"
+    },
+    "title": {
+      "translate": "advancements.watery_grave.title"
+    },
+    "description": {
+      "translate": "advancements.watery_grave.descr"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "watery_grave": {
+      "trigger": "minecraft:changed_dimension",
+      "conditions": {
+        "to": "infinite_abyss:fifth_layer"
+      }
+    }
+  },
+  "parent": "infinite_abyss:under_the_lava"
+}

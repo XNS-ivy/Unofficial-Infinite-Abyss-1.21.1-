@@ -1,0 +1,138 @@
+{
+  "has_precipitation": true,
+  "temperature": 0.5,
+  "downfall": 0.5,
+  "effects": {
+    "foliage_color": -6724096,
+    "grass_color": -6724096,
+    "sky_color": -14873318,
+    "fog_color": -14873318,
+    "water_color": -13421824,
+    "water_fog_color": -13421824
+  },
+  "spawners": {
+    "monster": [
+      {
+        "type": "zombie",
+        "weight": 20,
+        "minCount": 1,
+        "maxCount": 4
+      },
+      {
+        "type": "enderman",
+        "weight": 4,
+        "minCount": 1,
+        "maxCount": 4
+      },
+      {
+        "type": "spider",
+        "weight": 60,
+        "minCount": 1,
+        "maxCount": 4
+      },
+      {
+        "type": "skeleton",
+        "weight": 60,
+        "minCount": 1,
+        "maxCount": 4
+      },
+      {
+        "type": "infinite_abyss:disgruntled_glow_bulb",
+        "weight": 60,
+        "minCount": 1,
+        "maxCount": 4
+      },
+      {
+        "type": "infinite_abyss:mushroom_spider",
+        "weight": 60,
+        "minCount": 1,
+        "maxCount": 4
+      },
+      {
+        "type": "infinite_abyss:puffball",
+        "weight": 5,
+        "minCount": 1,
+        "maxCount": 1
+      },
+      {
+        "type": "infinite_abyss:huge_puffball",
+        "weight": 1,
+        "minCount": 1,
+        "maxCount": 1
+      }
+    ],
+    "creature": [
+      {
+        "type": "mooshroom",
+        "weight": 60,
+        "minCount": 1,
+        "maxCount": 4
+      }
+    ],
+    "ambient": [],
+    "axolotls": [],
+    "underground_water_creature": [],
+    "water_creature": [],
+    "water_ambient": [],
+    "misc": []
+  },
+  "spawn_costs": {},
+  "carvers": {
+    "air": [
+      "minecraft:cave",
+      "minecraft:cave_extra_underground",
+      "minecraft:canyon"
+    ]
+  },
+  "features": [
+    [],
+    [],
+    [],
+    [
+      "infinite_abyss:mineshaft_spawner_feature",
+      "infinite_abyss:shroom_1_feature",
+      "infinite_abyss:shoom_2_feature",
+      "infinite_abyss:shroom_3_feature",
+      "infinite_abyss:shroom_4_feature",
+      "infinite_abyss:shroom_5_feature",
+      "infinite_abyss:shroom_6_feature",
+      "infinite_abyss:shroom_7_feature"
+    ],
+    [],
+    [],
+    [],
+    [
+      "infinite_abyss:blue_mushroom",
+      "infinite_abyss:green_mushroom",
+      "infinite_abyss:large_brown_mushroom",
+      "infinite_abyss:large_brown_mushrooms",
+      "infinite_abyss:large_red_mushroom",
+      "infinite_abyss:medium_brown_mushroom",
+      "infinite_abyss:medium_red_mushroom",
+      "infinite_abyss:fairy_mushroom",
+      "infinite_abyss:small_fairy_mushroom",
+      "infinite_abyss:large_glowing_mushroom",
+      "infinite_abyss:large_glowing_mushroom_pink",
+      "infinite_abyss:large_mushrooms",
+      "infinite_abyss:very_large_mushrooms",
+      "infinite_abyss:sporetower",
+      "infinite_abyss:puffballs",
+      "infinite_abyss:glow_bulb",
+      "infinite_abyss:hanging_shroom_feature",
+      "infinite_abyss:hanging_shroomlight_feature",
+      "infinite_abyss:mycelium_vines",
+      "infinite_abyss:strange_stems",
+      "infinite_abyss:glowing_green_fungus",
+      "infinite_abyss:prismashroom",
+      "infinite_abyss:fourth_layer_cobbled_deepstone",
+      "infinite_abyss:fourth_layer_deepslate",
+      "infinite_abyss:fourth_layer_flowering_deepstone",
+      "infinite_abyss:slimy_deepstone"
+    ],
+    [],
+    [
+      "infinite_abyss:fourth_layer_cavern_tree"
+    ],
+    []
+  ]
+}

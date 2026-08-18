@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "infinite_abyss:block/fourth_layer_mycelium_bottom",
+    "up": "infinite_abyss:block/mycelium_top",
+    "north": "infinite_abyss:block/mycelium_top",
+    "east": "infinite_abyss:block/mycelium_top",
+    "south": "infinite_abyss:block/mycelium_top",
+    "west": "infinite_abyss:block/mycelium_top",
+    "particle": "infinite_abyss:block/fourth_layer_mycelium_bottom"
+  },
+  "render_type": "solid"
+}

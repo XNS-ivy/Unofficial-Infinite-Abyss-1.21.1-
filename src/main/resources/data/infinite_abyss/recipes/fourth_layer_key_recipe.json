@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " ab",
+    "acb",
+    "ca "
+  ],
+  "key": {
+    "a": {
+      "item": "infinite_abyss:red_glowing_crystal"
+    },
+    "b": {
+      "item": "infinite_abyss:glowing_red_crystal"
+    },
+    "c": {
+      "item": "infinite_abyss:deeprock_golem_spirit_stone"
+    }
+  },
+  "result": {
+    "item": "infinite_abyss:fourth_layer",
+    "count": 1
+  }
+}

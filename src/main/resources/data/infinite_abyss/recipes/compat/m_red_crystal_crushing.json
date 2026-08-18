@@ -1,0 +1,20 @@
+{
+    "conditions": [
+        {
+            "type": "forge:mod_loaded",
+            "modid": "mekanism"
+        }
+    ],
+    "type": "mekanism:crushing",
+    "input": {
+        "ingredient": [
+            {
+                "item": "infinite_abyss:glowing_red_crystal"
+            }
+        ]
+    },
+    "output": {
+        "count": 1,
+        "item": "infinite_abyss:rough_red_crystal"
+    }
+}

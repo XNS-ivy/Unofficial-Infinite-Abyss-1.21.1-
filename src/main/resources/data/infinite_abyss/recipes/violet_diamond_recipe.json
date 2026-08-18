@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a"
+  ],
+  "key": {
+    "a": {
+      "item": "infinite_abyss:violet_diamond_block"
+    }
+  },
+  "result": {
+    "item": "infinite_abyss:violet_diamond",
+    "count": 9
+  }
+}

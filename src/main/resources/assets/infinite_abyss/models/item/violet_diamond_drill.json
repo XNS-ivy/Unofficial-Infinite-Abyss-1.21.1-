@@ -1,0 +1,7 @@
+{
+  "parent": "infinite_abyss:custom/drill_2023",
+  "textures": {
+    "0": "infinite_abyss:block/violet_diamond_drill_custom",
+    "particle": "infinite_abyss:item/violet_diamond_drill"
+  }
+}

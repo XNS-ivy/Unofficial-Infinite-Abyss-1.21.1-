@@ -1,0 +1,11 @@
+{
+  "parent": "infinite_abyss:custom/mushroom_model_tall_2023",
+  "textures": {
+    "all": "infinite_abyss:block/large_red_mushroom",
+    "particle": "infinite_abyss:block/large_red_mushroom",
+    "1": "infinite_abyss:block/mushroom_block_inside",
+    "2": "infinite_abyss:block/mushroom_stem",
+    "5": "infinite_abyss:block/red_mushroom_block"
+  },
+  "render_type": "cutout"
+}

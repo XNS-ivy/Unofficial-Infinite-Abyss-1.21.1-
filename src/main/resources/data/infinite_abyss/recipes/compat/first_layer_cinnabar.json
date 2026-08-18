@@ -1,0 +1,63 @@
+{
+    "conditions": [
+        {
+            "type": "forge:mod_loaded",
+            "modid": "immersiveengineering"
+        }
+    ],
+    "type": "immersiveengineering:mineral_mix",
+    "dimensions": [
+        "infinite_abyss:first_layer"
+    ],
+    "fail_chance": 0.1,
+    "ores": [
+        {
+            "chance": 0.6,
+            "output": {
+                "item": "minecraft:deepslate_redstone_ore"
+            }
+        },
+        {
+            "chance": 0.4,
+            "output": {
+                "tag": "forge:dusts/sulfur"
+            }
+        },
+        {
+            "chance": 0.3,
+            "conditions": [
+                {
+                    "type": "forge:not",
+                    "value": {
+                        "type": "forge:tag_empty",
+                        "tag": "forge:ores/mercury"
+                    }
+                }
+            ],
+            "output": {
+                "tag": "forge:ores/mercury"
+            }
+        }
+    ],
+    "spoils": [
+        {
+            "chance": 0.1,
+            "output": {
+                "item": "minecraft:gravel"
+            }
+        },
+        {
+            "chance": 0.6,
+            "output": {
+                "item": "infinite_abyss:deepstone"
+            }
+        },
+        {
+            "chance": 0.3,
+            "output": {
+                "item": "minecraft:cobbled_deepslate"
+            }
+        }
+    ],
+    "weight": 15
+}

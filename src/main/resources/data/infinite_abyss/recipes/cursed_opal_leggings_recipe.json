@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aaa",
+    "aba",
+    "a a"
+  ],
+  "key": {
+    "a": {
+      "item": "infinite_abyss:cursed_opal"
+    },
+    "b": {
+      "item": "infinite_abyss:opal"
+    }
+  },
+  "result": {
+    "item": "infinite_abyss:cursed_opal_armor_leggings",
+    "count": 1
+  }
+}

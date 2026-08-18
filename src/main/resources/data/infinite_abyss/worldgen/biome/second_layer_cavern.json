@@ -1,0 +1,119 @@
+{
+  "has_precipitation": true,
+  "temperature": 2,
+  "downfall": 0.5,
+  "effects": {
+    "ambient_sound": "ambient.basalt_deltas.loop",
+    "mood_sound": {
+      "sound": "ambient.basalt_deltas.mood",
+      "tick_delay": 6000,
+      "offset": 8,
+      "block_search_extent": 2
+    },
+    "additions_sound": {
+      "sound": "ambient.basalt_deltas.additions",
+      "tick_chance": 0.0111
+    },
+    "foliage_color": -10066432,
+    "grass_color": -10066432,
+    "sky_color": -9618131,
+    "fog_color": -9618131,
+    "water_color": 4159204,
+    "water_fog_color": 329011
+  },
+  "spawners": {
+    "monster": [
+      {
+        "type": "skeleton",
+        "weight": 20,
+        "minCount": 1,
+        "maxCount": 4
+      },
+      {
+        "type": "ghast",
+        "weight": 1,
+        "minCount": 1,
+        "maxCount": 1
+      },
+      {
+        "type": "zombie",
+        "weight": 20,
+        "minCount": 1,
+        "maxCount": 4
+      },
+      {
+        "type": "enderman",
+        "weight": 20,
+        "minCount": 1,
+        "maxCount": 4
+      },
+      {
+        "type": "piglin",
+        "weight": 20,
+        "minCount": 1,
+        "maxCount": 4
+      },
+      {
+        "type": "infinite_abyss:deeprock_golem",
+        "weight": 20,
+        "minCount": 1,
+        "maxCount": 4
+      }
+    ],
+    "creature": [],
+    "ambient": [],
+    "axolotls": [],
+    "underground_water_creature": [],
+    "water_creature": [],
+    "water_ambient": [],
+    "misc": []
+  },
+  "spawn_costs": {},
+  "carvers": {
+    "air": [
+      "minecraft:cave",
+      "minecraft:cave_extra_underground",
+      "minecraft:canyon"
+    ]
+  },
+  "features": [
+    [],
+    [],
+    [],
+    [
+      "infinite_abyss:l_2_s_1_feature",
+      "infinite_abyss:l_2_s_2_feature",
+      "infinite_abyss:l_2_s_3_feature",
+      "infinite_abyss:l_2_s_4_feature",
+      "infinite_abyss:l_2_s_5_feature",
+      "infinite_abyss:l_2_s_6_feature"
+    ],
+    [],
+    [],
+    [
+      "minecraft:ore_coal_upper",
+      "minecraft:ore_iron_upper",
+      "minecraft:ore_gold",
+      "minecraft:ore_redstone",
+      "minecraft:ore_diamond",
+      "infinite_abyss:charium_ore",
+      "infinite_abyss:astarium_ore"
+    ],
+    [
+      "infinite_abyss:emerald_crystal",
+      "infinite_abyss:emerald_crystal_2",
+      "infinite_abyss:golden_topaz_crystal",
+      "infinite_abyss:golden_topaz_crystal_2",
+      "infinite_abyss:glowing_red_crystal",
+      "infinite_abyss:red_glowing_crystal",
+      "infinite_abyss:layer_2_stalagmite",
+      "infinite_abyss:second_layer_deepstone_rock",
+      "infinite_abyss:red_cobbled_deepstone"
+    ],
+    [],
+    [
+      "infinite_abyss:second_layer_cavern_tree"
+    ],
+    []
+  ]
+}

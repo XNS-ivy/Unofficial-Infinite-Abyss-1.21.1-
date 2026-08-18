@@ -1,0 +1,20 @@
+{
+  "replace": false,
+  "values": [
+    "infinite_abyss:cursed_opal_sword",
+    "infinite_abyss:violet_diamond_sword",
+    "minecraft:diamond_sword",
+    "minecraft:netherite_sword",
+    "minecraft:wooden_sword",
+    "minecraft:stone_sword",
+    "minecraft:iron_sword",
+    "minecraft:golden_sword",
+    "minecraft:wooden_axe",
+    "minecraft:stone_axe",
+    "minecraft:iron_axe",
+    "minecraft:golden_axe",
+    "minecraft:diamond_axe",
+    "minecraft:netherite_axe",
+    "infinite_abyss:cursed_opal_axe"
+  ]
+}

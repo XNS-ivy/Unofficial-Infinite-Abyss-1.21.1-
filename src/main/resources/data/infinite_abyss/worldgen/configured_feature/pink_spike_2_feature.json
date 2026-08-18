@@ -1,0 +1,14 @@
+{
+  "type": "infinite_abyss:structure_feature",
+  "config": {
+    "structure": "infinite_abyss:pinkspike_2",
+    "random_rotation": true,
+    "random_mirror": true,
+    "ignored_blocks": "minecraft:structure_block",
+    "offset": [
+      0,
+      -41,
+      0
+    ]
+  }
+}

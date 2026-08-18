@@ -1,0 +1,37 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "infinite_abyss:violet_diamond"
+    },
+    {
+      "item": "infinite_abyss:violet_diamond"
+    },
+    {
+      "item": "infinite_abyss:violet_diamond"
+    },
+    {
+      "item": "infinite_abyss:violet_diamond"
+    },
+    {
+      "item": "infinite_abyss:violet_diamond"
+    },
+    {
+      "item": "infinite_abyss:violet_diamond"
+    },
+    {
+      "item": "infinite_abyss:violet_diamond"
+    },
+    {
+      "item": "infinite_abyss:violet_diamond"
+    },
+    {
+      "item": "infinite_abyss:violet_diamond"
+    }
+  ],
+  "result": {
+    "item": "infinite_abyss:violet_diamond_block",
+    "count": 1
+  }
+}

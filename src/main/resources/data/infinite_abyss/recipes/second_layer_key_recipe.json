@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " ab",
+    "abb",
+    "ba "
+  ],
+  "key": {
+    "a": {
+      "item": "infinite_abyss:pink_glowing_crystal"
+    },
+    "b": {
+      "item": "infinite_abyss:glowing_pink_crystal"
+    }
+  },
+  "result": {
+    "item": "infinite_abyss:second_layer",
+    "count": 1
+  }
+}

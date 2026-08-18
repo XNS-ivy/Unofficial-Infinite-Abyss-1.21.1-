@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "item": "infinite_abyss:perfect_red_crystal"
+    },
+    "title": {
+      "translate": "advancements.master_jewler.title"
+    },
+    "description": {
+      "translate": "advancements.master_jewler.descr"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "master_jewler": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "infinite_abyss:getting_warmer"
+}

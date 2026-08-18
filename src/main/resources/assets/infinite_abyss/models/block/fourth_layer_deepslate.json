@@ -1,0 +1,8 @@
+{
+  "parent": "block/cube_all",
+  "textures": {
+    "all": "infinite_abyss:block/fourth_layer_deepslate",
+    "particle": "infinite_abyss:block/fourth_layer_deepslate"
+  },
+  "render_type": "solid"
+}

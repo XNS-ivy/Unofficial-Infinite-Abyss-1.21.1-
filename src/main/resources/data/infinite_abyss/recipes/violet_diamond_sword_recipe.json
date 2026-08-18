@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " a ",
+    "bab",
+    "cdc"
+  ],
+  "key": {
+    "a": {
+      "item": "infinite_abyss:violet_diamond"
+    },
+    "b": {
+      "item": "infinite_abyss:deepsilver_plate"
+    },
+    "c": {
+      "item": "minecraft:quartz"
+    },
+    "d": {
+      "item": "minecraft:blaze_rod"
+    }
+  },
+  "result": {
+    "item": "infinite_abyss:violet_diamond_sword",
+    "count": 1
+  }
+}

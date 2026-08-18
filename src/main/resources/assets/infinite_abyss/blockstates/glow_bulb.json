@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "half=upper": {
+      "model": "infinite_abyss:block/glow_bulb"
+    },
+    "half=lower": {
+      "model": "infinite_abyss:block/glow_bulb_bottom"
+    }
+  }
+}

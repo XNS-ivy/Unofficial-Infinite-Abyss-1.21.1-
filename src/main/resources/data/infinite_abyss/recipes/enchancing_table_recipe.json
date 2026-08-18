@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aaa",
+    "aba",
+    "ccc"
+  ],
+  "key": {
+    "a": {
+      "item": "infinite_abyss:deepsilver_plate"
+    },
+    "b": {
+      "item": "minecraft:smithing_table"
+    },
+    "c": {
+      "item": "minecraft:emerald"
+    }
+  },
+  "result": {
+    "item": "infinite_abyss:enhancing_table",
+    "count": 1
+  }
+}

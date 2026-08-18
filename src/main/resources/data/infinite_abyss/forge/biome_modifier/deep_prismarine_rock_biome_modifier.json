@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "infinite_abyss:fith_layer_cave",
+  "features": "infinite_abyss:deep_prismarine_rock",
+  "step": "vegetal_decoration"
+}

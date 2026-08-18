@@ -1,0 +1,24 @@
+{
+    "conditions": [
+        {
+          "type": "forge:mod_loaded",
+          "modid": "create"
+        }
+    ],
+    "type": "create:splashing",
+    "ingredients": [
+    	{
+    		"item": "infinite_abyss:slimy_deepstone"
+    	}
+    ], 
+	"results": [
+		{
+			"item": "infinite_abyss:deepstone",
+			"count": 1,
+			"chance": 1,
+            "item": "minecraft:slimeball",
+			"count": 1,
+			"chance": 0.1
+		}
+	]
+}

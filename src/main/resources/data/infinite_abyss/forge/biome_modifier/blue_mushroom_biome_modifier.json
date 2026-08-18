@@ -1,0 +1,10 @@
+{
+  "type": "forge:add_features",
+  "biomes": [
+    "infinite_abyss:first_layer_cavern",
+    "infinite_abyss:seventh_layer_cavern",
+    "infinite_abyss:fourth_layer_cavern"
+  ],
+  "features": "infinite_abyss:blue_mushroom",
+  "step": "vegetal_decoration"
+}

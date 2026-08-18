@@ -1,0 +1,9 @@
+{
+  "parent": "infinite_abyss:custom/stalagmitetall",
+  "textures": {
+    "all": "infinite_abyss:block/layer_1_stalagmite",
+    "particle": "infinite_abyss:block/layer_1_stalagmite",
+    "missing": "infinite_abyss:block/deepstone"
+  },
+  "render_type": "cutout"
+}

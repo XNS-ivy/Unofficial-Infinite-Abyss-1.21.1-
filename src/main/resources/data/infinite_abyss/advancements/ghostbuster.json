@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "item": "infinite_abyss:ectoplasm"
+    },
+    "title": {
+      "translate": "advancements.ghostbuster.title"
+    },
+    "description": {
+      "translate": "advancements.ghostbuster.descr"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "ghostbuster": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "infinite_abyss:go_no_further"
+}

@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "item": "infinite_abyss:tentacle"
+    },
+    "title": {
+      "translate": "advancements.such_a_shame.title"
+    },
+    "description": {
+      "translate": "advancements.such_a_shame.descr"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "such_a_shame": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "infinite_abyss:under_the_lava"
+}

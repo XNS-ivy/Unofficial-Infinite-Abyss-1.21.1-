@@ -1,0 +1,8 @@
+{
+  "type": "forge:add_features",
+  "biomes": {
+    "type": "forge:any"
+  },
+  "features": "infinite_abyss:glowing_green_crystal_block",
+  "step": "underground_ores"
+}

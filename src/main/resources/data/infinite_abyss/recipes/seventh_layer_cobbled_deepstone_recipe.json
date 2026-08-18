@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "infinite_abyss:seventh_layer_deepstone"
+    }
+  ],
+  "result": {
+    "item": "infinite_abyss:seventh_layer_cobbled_deepstone",
+    "count": 1
+  }
+}

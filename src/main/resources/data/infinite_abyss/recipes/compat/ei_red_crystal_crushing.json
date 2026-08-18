@@ -1,0 +1,20 @@
+{
+    "conditions": [
+        {
+            "type": "forge:mod_loaded",
+            "modid": "immersiveengineering"
+        }
+    ],
+    "type": "immersiveengineering:crusher",
+    "energy": 6000,
+    "input": {
+        "item": "infinite_abyss:glowing_red_crystal"
+    },
+    "result": {
+        "base_ingredient": {
+        "item": "infinite_abyss:rough_red_crystal"
+        },
+        "count": 1
+    },
+    "secondaries": []
+}
